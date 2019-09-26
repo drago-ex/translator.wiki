@@ -1,5 +1,4 @@
 ## How to begin
-
 Put the trait into the presenter.
 ```php
 use Drago\Localization\Locale

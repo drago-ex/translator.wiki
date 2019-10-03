@@ -14,6 +14,7 @@ hello.world = Hello, world'!'
 ```
 
 **Processing files with translation**
+
 In the Presenter, we create the method below and add the path to the translation files.
 
 ```php

@@ -37,7 +37,7 @@ public function getTranslator(): Translator
 $this->template->lang = $this->lang;
 
 // Translation in templates.
-$this->template->setTranslator($this->translate());
+$this->template->setTranslator($this->getTranslator());
 ```
 
 **Macro for translation in template**

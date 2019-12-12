@@ -1,5 +1,11 @@
 **How to begin**
 
+Register the class in the configuration file.
+```
+services:
+	- Drago\Localization\Translator
+```
+
 Put the trait into the presenter.
 ```php
 use Drago\Localization\Locale

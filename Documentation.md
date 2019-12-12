@@ -20,7 +20,7 @@ In the Presenter, we create the method below and add the path to the translation
 ```php
 protected function getTranslator(): Translator
 {
-	return $this->createTranslator(__DIR__ . '/' . $this->lang . '.ini');
+	return $this->createTranslator(__DIR__ . '/' . $this->lang);
 }
 ```
 

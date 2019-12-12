@@ -53,7 +53,7 @@ $form->addText('hello', 'hello.world');
 
 **Route for translation**
 ```php
-$router->addRoute('[<lang cs|en>/]<presenter>/<action>', 'Presenter:action');
+$router->addRoute('[<lang=en cs|en>/]<presenter>/<action>', 'Presenter:action');
 ```
 
 **Switching languages**

@@ -26,15 +26,12 @@ hello.world = Hello, world'!'
 
 **Translation for templates**
 
+The current language.
 ```php
-// The current language.
-$this->template->lang = $this->lang;
-
-// Translation in templates.
-$this->template->setTranslator($this->getTranslator());
+{$this->lang};
 ```
 
-**Macro for translation in template**
+Macro for translation in template.
 ```latte
 {_'hello.world'}
 ```

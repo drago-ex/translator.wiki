@@ -1,14 +1,19 @@
 **How to begin**
 
-Register the class in the configuration file.
+Register extension.
 ```
-services:
-	- Drago\Localization\Translator
+extensions:
+	- Drago\Localization\DI\TranslatorExtension(%appDir%/locale)
 ```
 
 Put the trait into the presenter.
 ```php
-use Drago\Localization\Locale
+use Drago\Localization\TranslatorAdapter
+```
+
+Call the translator with this method.
+```php
+$this->getTranslator();
 ```
 
 **Creating translation files**
@@ -17,17 +22,6 @@ Anywhere in a project we create a file called en.ini in which we will define the
 
 ```ini
 hello.world = Hello, world'!'
-```
-
-**Processing files with translation**
-
-In the Presenter, we create the method below and add the path to the translation files.
-
-```php
-public function getTranslator(): Translator
-{
-	return $this->createTranslator(__DIR__ . '/locales/' . $this->lang);
-}
 ```
 
 **Translation for templates**

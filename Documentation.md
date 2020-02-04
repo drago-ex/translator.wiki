@@ -18,7 +18,7 @@ $this->getTranslator();
 
 **Creating translation files**
 
-Anywhere in a project we create a file called en.ini in which we will define the necessary translation.
+In the locale directory create en.ini with translation.
 
 ```ini
 hello.world = Hello, world'!'

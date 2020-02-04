@@ -28,7 +28,7 @@ hello.world = Hello, world'!'
 
 The current language.
 ```php
-{$this->lang};
+{$this->lang}
 ```
 
 Macro for translation in template.

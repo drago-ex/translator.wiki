@@ -42,6 +42,18 @@ $form->setTranslator($this->getTranslator());
 $form->addText('hello', 'hello.world');
 ```
 
+**Add custom path to translate file**
+
+We will rewrite this method for the actual translation path.
+```php
+public function getTranslator(): Translator
+{
+	$translator = $this->translator;
+	$translator->setCustomTranslate('/path/to/dir/' . $this->lang . '.ini');
+	return $translator;
+}
+```
+
 **Route for translation**
 ```php
 $router->addRoute('[<lang=en cs|en>/]<presenter>/<action>', 'Presenter:action');
